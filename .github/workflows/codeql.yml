@@ -21,6 +21,6 @@ jobs:
       security-events: write
       contents: read
       actions: read
-    uses: rae004/.github/.github/workflows/codeql.yml@57800fdc8271531a03eb1cf7f7a4b41ca841a896 # v0.2.0
+    uses: rae004/.github/.github/workflows/codeql.yml@45a58161ae49b052955564a5a6e8d2b86a64c041 # v0.3.1
     with:
       languages: '["python"]'
