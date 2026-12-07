@@ -14,4 +14,4 @@ permissions:
 
 jobs:
   title:
-    uses: rae004/.github/.github/workflows/pr-title.yml@5bc9b7d39611874852d144fc0bb668eb989bb4e8 # v0.1.0
+    uses: rae004/.github/.github/workflows/pr-title.yml@45a58161ae49b052955564a5a6e8d2b86a64c041 # v0.3.1
