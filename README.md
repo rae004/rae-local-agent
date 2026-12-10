@@ -1,5 +1,7 @@
 # local-agent
 
+Demo run: this change was queued from a GitHub issue by the local agent.
+
 An MCP server that exposes a local Ollama coder model as a bounded
 code-transformation tool for [Claude Code](https://claude.com/claude-code)
 (or any MCP client).
