@@ -18,4 +18,4 @@ jobs:
   release:
     permissions:
       contents: write
-    uses: rae004/.github/.github/workflows/release.yml@fcd5651a85358ae493b7d81d68345255500f7e3c # v0.5.2
+    uses: rae004/.github/.github/workflows/release.yml@49ab62b50d170524c7db13af61ef6397031622c2 # v0.5.3
